@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import NavBar from "./NavBar";
-import { Theme } from "@radix-ui/themes";
+import { Theme, ThemePanel } from "@radix-ui/themes";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,13 +31,10 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-      <Theme>
-        <NavBar />
-        
-        <main className="p-5"> {children} </main>
-
-
-      </Theme>
+        <Theme accentColor="violet">
+          <NavBar />
+          <main className="p-5"> {children} </main>
+        </Theme>
       </body>
 
     </html>

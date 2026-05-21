@@ -1,5 +1,7 @@
 'use client'
 import { Button, TextArea, TextField } from '@radix-ui/themes'
+import SimpleMDE from "react-simplemde-editor";
+import "easymde/dist/easymde.min.css";
 import React from 'react'
 
 const NewIssuePage = () => {
@@ -8,7 +10,7 @@ const NewIssuePage = () => {
         <TextField.Root placeholder='Enter Issue title'>
         </TextField.Root>
 
-        <TextArea placeholder='Enter Description'></TextArea>
+        <SimpleMDE placeholder='Enter Description'> </SimpleMDE>
 
         <Button>Submit issue</Button>
       
