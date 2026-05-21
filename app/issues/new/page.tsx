@@ -1,0 +1,19 @@
+'use client'
+import { Button, TextArea, TextField } from '@radix-ui/themes'
+import React from 'react'
+
+const NewIssuePage = () => {
+  return (
+    <div className='max-w-xl space-y-3'>
+        <TextField.Root placeholder='Enter Issue title'>
+        </TextField.Root>
+
+        <TextArea placeholder='Enter Description'></TextArea>
+
+        <Button>Submit issue</Button>
+      
+    </div>
+  )
+}
+
+export default NewIssuePage
