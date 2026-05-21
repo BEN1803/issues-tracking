@@ -1,9 +1,10 @@
 import React from 'react'
+import { Button } from '@radix-ui/themes'
 
 const issuesPage = () => {
   return (
     <div>
-      Issues Page
+      <Button>Add issue</Button>
     </div>
   )
 }
